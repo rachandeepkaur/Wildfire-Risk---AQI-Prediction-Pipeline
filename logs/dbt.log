@@ -1,0 +1,80 @@
+[0m08:53:53.644516 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1126fc590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1135bfc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1135bfed0>]}
+
+
+============================== 08:53:53.652434 | 93f9e31e-b89f-45d5-8b16-ea7f08fdbe28 ==============================
+[0m08:53:53.652434 [info ] [MainThread]: Running with dbt=1.11.8
+[0m08:53:53.653383 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'no_print': 'None', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'write_json': 'True', 'fail_fast': 'False', 'target_path': 'None', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'log_format': 'default', 'profiles_dir': '/Users/pc/.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt test --select historical_analytics', 'static_parser': 'True', 'empty': 'None', 'printer_width': '80', 'quiet': 'False', 'warn_error': 'None', 'version_check': 'True', 'use_experimental_parser': 'False', 'use_colors': 'True'}
+[0m08:53:53.654309 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/pc/Documents/sjsu/Data-226/Real-Time-Wildfire-Risk-and-Air-Quality-Prediction-System-for-California/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m08:53:53.662703 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": false, "command_wall_clock_time": 0.15192096, "process_in_blocks": "0", "process_kernel_time": 0.556094, "process_mem_max_rss": "125775872", "process_out_blocks": "0", "process_user_time": 4.070898}
+[0m08:53:53.663936 [debug] [MainThread]: Command `dbt test` failed at 08:53:53.663577 after 0.15 seconds
+[0m08:53:53.664748 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11364a190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11366a330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11345f8a0>]}
+[0m08:53:53.665480 [debug] [MainThread]: Flushing usage events
+[0m08:53:54.240799 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:05:07.410301 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111fc0590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112e7bc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112e7bed0>]}
+
+
+============================== 13:05:07.417895 | ae425316-ecad-48a2-9402-90420b819520 ==============================
+[0m13:05:07.417895 [info ] [MainThread]: Running with dbt=1.11.8
+[0m13:05:07.418944 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'static_parser': 'True', 'introspect': 'True', 'use_experimental_parser': 'False', 'debug': 'False', 'target_path': 'None', 'fail_fast': 'False', 'use_colors': 'True', 'indirect_selection': 'eager', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'warn_error': 'None', 'profiles_dir': '/Users/pc/.dbt', 'empty': 'False', 'log_path': 'logs', 'partial_parse': 'True', 'quiet': 'False', 'log_format': 'default', 'no_print': 'None', 'version_check': 'True', 'log_cache_events': 'False', 'invocation_command': 'dbt run'}
+[0m13:05:07.419922 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/pc/Documents/sjsu/Data-226/Real-Time-Wildfire-Risk-and-Air-Quality-Prediction-System-for-California/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m13:05:07.423762 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.14525086, "process_in_blocks": "0", "process_kernel_time": 0.401583, "process_mem_max_rss": "126881792", "process_out_blocks": "0", "process_user_time": 4.031596}
+[0m13:05:07.424662 [debug] [MainThread]: Command `dbt run` failed at 13:05:07.424475 after 0.15 seconds
+[0m13:05:07.425521 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112f1a190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112f36330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112d278a0>]}
+[0m13:05:07.426259 [debug] [MainThread]: Flushing usage events
+[0m13:05:07.845668 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:26:10.718668 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1112f8590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112187c50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112187ed0>]}
+
+
+============================== 13:26:10.728473 | cfb17d3d-ed12-49f5-85e2-c4f5d52db748 ==============================
+[0m13:26:10.728473 [info ] [MainThread]: Running with dbt=1.11.8
+[0m13:26:10.729487 [debug] [MainThread]: running dbt with arguments {'profiles_dir': '/Users/pc/.dbt', 'empty': 'False', 'debug': 'False', 'target_path': 'None', 'log_path': 'logs', 'write_json': 'True', 'log_cache_events': 'False', 'use_experimental_parser': 'False', 'warn_error': 'None', 'indirect_selection': 'eager', 'version_check': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'invocation_command': 'dbt run', 'no_print': 'None', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'fail_fast': 'False', 'quiet': 'False', 'static_parser': 'True', 'partial_parse': 'True', 'introspect': 'True', 'printer_width': '80'}
+[0m13:26:10.730499 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/pc/Documents/sjsu/Data-226/Real-Time-Wildfire-Risk-and-Air-Quality-Prediction-System-for-California/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m13:26:10.735669 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.15254958, "process_in_blocks": "0", "process_kernel_time": 0.52422, "process_mem_max_rss": "125124608", "process_out_blocks": "0", "process_user_time": 4.048166}
+[0m13:26:10.736655 [debug] [MainThread]: Command `dbt run` failed at 13:26:10.736459 after 0.15 seconds
+[0m13:26:10.737340 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112212190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112232330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11202b8a0>]}
+[0m13:26:10.738009 [debug] [MainThread]: Flushing usage events
+[0m13:26:11.353160 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:58:01.041481 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x112a68590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11392bc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11392bed0>]}
+
+
+============================== 16:58:01.052228 | 7c8767ed-3e64-40b1-9232-4e7aae7eb476 ==============================
+[0m16:58:01.052228 [info ] [MainThread]: Running with dbt=1.11.8
+[0m16:58:01.053237 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'target_path': 'None', 'profiles_dir': '/Users/pc/.dbt', 'quiet': 'False', 'log_path': 'logs', 'printer_width': '80', 'introspect': 'True', 'fail_fast': 'False', 'partial_parse': 'True', 'debug': 'False', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt run', 'use_colors': 'True', 'indirect_selection': 'eager', 'version_check': 'True', 'static_parser': 'True', 'no_print': 'None'}
+[0m16:58:01.054178 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/pc/Documents/sjsu/Data-226/Real-Time-Wildfire-Risk-and-Air-Quality-Prediction-System-for-California/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m16:58:01.059572 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.15163109, "process_in_blocks": "0", "process_kernel_time": 0.526251, "process_mem_max_rss": "126414848", "process_out_blocks": "0", "process_user_time": 4.121323}
+[0m16:58:01.060660 [debug] [MainThread]: Command `dbt run` failed at 16:58:01.060424 after 0.15 seconds
+[0m16:58:01.061331 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1139ba190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1139de330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1137cb8a0>]}
+[0m16:58:01.061974 [debug] [MainThread]: Flushing usage events
+[0m16:58:01.709729 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:43:32.468377 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x111a8c590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11294fc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11294fed0>]}
+
+
+============================== 22:43:32.478532 | af90a8a9-71aa-4068-99e4-b40b8715c341 ==============================
+[0m22:43:32.478532 [info ] [MainThread]: Running with dbt=1.11.8
+[0m22:43:32.479941 [debug] [MainThread]: running dbt with arguments {'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'log_format': 'default', 'use_experimental_parser': 'False', 'log_path': 'logs', 'printer_width': '80', 'partial_parse': 'True', 'static_parser': 'True', 'empty': 'False', 'cache_selected_only': 'False', 'version_check': 'True', 'fail_fast': 'False', 'no_print': 'None', 'use_colors': 'True', 'invocation_command': 'dbt run --select historical_analytics', 'warn_error': 'None', 'introspect': 'True', 'log_cache_events': 'False', 'quiet': 'False', 'profiles_dir': '/Users/pc/.dbt', 'indirect_selection': 'eager', 'write_json': 'True', 'debug': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m22:43:32.481066 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/pc/Documents/sjsu/Data-226/Real-Time-Wildfire-Risk-and-Air-Quality-Prediction-System-for-California/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m22:43:32.486986 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.22121845, "process_in_blocks": "0", "process_kernel_time": 0.620032, "process_mem_max_rss": "126918656", "process_out_blocks": "0", "process_user_time": 4.648116}
+[0m22:43:32.488554 [debug] [MainThread]: Command `dbt run` failed at 22:43:32.488247 after 0.22 seconds
+[0m22:43:32.489514 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1129da190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1129fe330>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1127ef8a0>]}
+[0m22:43:32.490221 [debug] [MainThread]: Flushing usage events
+[0m22:43:32.938787 [debug] [MainThread]: An error was encountered while trying to flush usage events
